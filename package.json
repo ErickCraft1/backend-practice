@@ -15,14 +15,16 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.15.0",
+      "version": "12.26.0",
       "onFail": "download"
     }
   },
-  "packageManager": "pnpm@12.15.0",
+  "packageManager": "pnpm@12.26.0",
   "type": "module",
   "devDependencies": {
+    "@types/express": "5.0.6",
     "@types/node": "26.6.5",
+    "express": "5.3.0",
     "tsx": "4.23.15",
     "typescript": "7.0.2"
   },
